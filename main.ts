@@ -12,6 +12,10 @@
 // denies the jam, declares a strike, and lands the punchline on the
 // thankless detail: nine years of service, zero thank-yous — and the
 // humans thanked the Wi-Fi instead. The Wi-Fi does nothing.
+// (The Wi-Fi line is the joke's second turn: the printer is not only
+// unthanked, it is passed over for a box that never printed a page.)
+// The line stays one breath long: error code, denial, strike, nine years,
+// zero thank-yous, and the Wi-Fi — each beat one clause, no filler words.
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
