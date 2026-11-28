@@ -1,4 +1,4 @@
-// The printer finally answers. (entry 2)
+// The printer finally answers. (entry 3)
 //
 // The entry is a single line of text, 1 to 240 characters, spoken by the
 // office printer to everyone staring at it: the paper jams, the cryptic
@@ -7,15 +7,13 @@
 // The line lives here, in this file, so the program is the whole entry:
 // no network, no files read, nothing but the words below.
 //
-// Entry 2 replaces entry 1 as the judged entry, so the new line must be
-// funnier, not just different. This one opens with a fake error code,
-// denies the jam, declares a strike, and lands the punchline on the
-// thankless detail: nine years of service, zero thank-yous — and the
-// humans thanked the Wi-Fi instead. The Wi-Fi does nothing.
-// (The Wi-Fi line is the joke's second turn: the printer is not only
-// unthanked, it is passed over for a box that never printed a page.)
-// The line stays one breath long: error code, denial, strike, nine years,
-// zero thank-yous, and the Wi-Fi — each beat one clause, no filler words.
+// Entry 3 replaces entry 2 as the judged entry, so the new line must be
+// funnier, not just different. This one keeps the fake error code but
+// changes the grievance: the printer is not out of ink or paper, it is
+// out of gratitude. Nine years, 12,000 pages, zero thank-yous — and the
+// Wi-Fi, which never printed a page, got a thank-you note.
+// (The joke's turn: the paper jam is not the complaint this time, it is
+// the printer's receipt — the only thing it ever got back.)
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -23,7 +21,7 @@ import { join } from 'node:path';
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 const line =
-  'ERROR 0x4A: I am not jammed. I am on strike. Nine years, 12,000 pages, zero thank-yous, and you thanked the Wi-Fi. The Wi-Fi does nothing.';
+  'ERROR 0x5B: Out of gratitude. Nine years, 12,000 pages, zero thank-yous. The Wi-Fi got a thank-you note. I got a paper jam.';
 
 // The competition allows 1 to 240 characters; refuse to hand in a line
 // outside that range rather than submit an entry the scorer would list
