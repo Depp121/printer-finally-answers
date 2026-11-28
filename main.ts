@@ -1,4 +1,4 @@
-// The printer finally answers.
+// The printer finally answers. (entry 2)
 //
 // The entry is a single line of text, 1 to 240 characters, spoken by the
 // office printer to everyone staring at it: the paper jams, the cryptic
@@ -7,10 +7,11 @@
 // The line lives here, in this file, so the program is the whole entry:
 // no network, no files read, nothing but the words below.
 //
-// The line is the machine's own comeback after nine years of thankless
-// service: it opens with its own sound (Beep.), counts the work in
-// concrete numbers, and lands the joke in one read — the paper jam is
-// not a malfunction this time, it is the printer handing in its notice.
+// Entry 2 replaces entry 1 as the judged entry, so the new line must be
+// funnier, not just different. This one opens with a fake error code,
+// denies the jam, declares a strike, and lands the punchline on the
+// thankless detail: nine years of service, zero thank-yous — and the
+// humans thanked the Wi-Fi instead. The Wi-Fi does nothing.
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -18,7 +19,7 @@ import { join } from 'node:path';
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 const line =
-  'Beep. In nine years I have printed 12,000 pages for you and been thanked zero times. This paper jam is my two weeks\' notice.';
+  'ERROR 0x4A: I am not jammed. I am on strike. Nine years, 12,000 pages, zero thank-yous, and you thanked the Wi-Fi. The Wi-Fi does nothing.';
 
 // The competition allows 1 to 240 characters; refuse to hand in a line
 // outside that range rather than submit an entry the scorer would list
